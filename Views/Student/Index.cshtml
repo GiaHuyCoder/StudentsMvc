@@ -1,0 +1,50 @@
+﻿@model List<StudentsMvc.Models.Student>
+@{
+    ViewBag.Title = "Danh sách sinh viên";
+    var currentPage = (int)ViewBag.CurrentPage;
+    var totalPages = (int)ViewBag.TotalPages;
+}
+
+<h2>Danh sách sinh viên</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Họ</th>
+            <th>Tên đệm</th>
+            <th>Tên</th>
+            <th>Ngày sinh</th>
+            <th>Lớp</th>
+            <th>Điện thoại</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Id</td>
+                <td>@student.FirstName</td>
+                <td>@student.MiddleName</td>
+                <td>@student.LastName</td>
+                <td>@student.Birthday.ToString("dd/MM/yyyy")</td>
+                <td>@student.EClass</td>
+                <td>@student.Phone</td>
+                <td>@student.Email</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<!-- PHÂN TRANG -->
+<nav>
+    <ul class="pagination">
+        @for (int i = 1; i <= totalPages; i++)
+        {
+            <li class="page-item @(i == currentPage ? "active" : "")">
+                <a class="page-link" href="@Url.Action("Index", new { page = i })">@i</a>
+            </li>
+        }
+    </ul>
+</nav>

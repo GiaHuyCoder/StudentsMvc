@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32519.379
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StudentsMvc", "StudentsMvc.csproj", "{31D5EB88-33F7-4E87-B1FB-DC6EA1082771}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentValidation", "..\StudentValidation\StudentValidation.csproj", "{9C75EA06-BC73-4E46-850C-48C91B6B5549}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31D5EB88-33F7-4E87-B1FB-DC6EA1082771}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31D5EB88-33F7-4E87-B1FB-DC6EA1082771}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31D5EB88-33F7-4E87-B1FB-DC6EA1082771}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31D5EB88-33F7-4E87-B1FB-DC6EA1082771}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C75EA06-BC73-4E46-850C-48C91B6B5549}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C75EA06-BC73-4E46-850C-48C91B6B5549}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C75EA06-BC73-4E46-850C-48C91B6B5549}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C75EA06-BC73-4E46-850C-48C91B6B5549}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C80C33FA-3DBA-4553-9EB6-4355AE38F582}
+	EndGlobalSection
+EndGlobal
